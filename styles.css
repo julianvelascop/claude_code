@@ -33,6 +33,65 @@
     --transition: 0.3s ease;
 }
 
+/* --- Dark Mode Variables --- */
+[data-theme="dark"] {
+    --primary: #3b82f6;
+    --primary-dark: #2563eb;
+    --primary-light: #60a5fa;
+    --primary-bg: rgba(59, 130, 246, 0.15);
+    --accent: #3b82f6;
+    --dark: #0a0f1a;
+    --dark-light: #111827;
+    --gray-900: #f3f4f6;
+    --gray-800: #e5e7eb;
+    --gray-700: #d1d5db;
+    --gray-600: #9ca3af;
+    --gray-500: #9ca3af;
+    --gray-400: #6b7280;
+    --gray-300: #4b5563;
+    --gray-200: #1f2937;
+    --gray-100: #1a2332;
+    --gray-50: #0f172a;
+    --white: #111827;
+}
+
+[data-theme="dark"] .navbar {
+    background: rgba(17, 24, 39, 0.95);
+}
+
+[data-theme="dark"] .navbar.scrolled {
+    border-bottom-color: #1f2937;
+}
+
+[data-theme="dark"] .hero {
+    background: linear-gradient(135deg, #030712 0%, #0a1628 50%, #0f2a5e 100%);
+}
+
+[data-theme="dark"] .hero-card {
+    background: rgba(255, 255, 255, 0.03);
+    border-color: rgba(255, 255, 255, 0.06);
+}
+
+[data-theme="dark"] .stat {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+[data-theme="dark"] .nav-toggle span {
+    background: var(--gray-700);
+}
+
+[data-theme="dark"] .nav-menu {
+    background: rgba(17, 24, 39, 0.98);
+}
+
+[data-theme="dark"] .footer {
+    background: #030712;
+}
+
+[data-theme="dark"] .contact-cta {
+    background: linear-gradient(135deg, #030712 0%, #0a1628 100%);
+}
+
 /* --- Reset & Base --- */
 *,
 *::before,
@@ -117,6 +176,40 @@ body {
 .nav-link.active {
     color: var(--primary);
     background: var(--primary-bg);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 16px;
+}
+
+.toggle-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid var(--gray-200);
+    background: var(--gray-100);
+    color: var(--gray-600);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.toggle-btn:hover {
+    background: var(--primary-bg);
+    color: var(--primary);
+    border-color: var(--primary-light);
+}
+
+.lang-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
 }
 
 .nav-toggle {
@@ -942,6 +1035,11 @@ body {
 
     .nav-menu.open {
         transform: translateY(0);
+    }
+
+    .nav-actions {
+        margin-left: auto;
+        margin-right: 12px;
     }
 
     .nav-toggle {
