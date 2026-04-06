@@ -82,7 +82,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- Fade-in on scroll (Intersection Observer) ---
     const fadeElements = document.querySelectorAll(
-        '.timeline-item, .highlight-card, .skill-category, .education-card, .contact-item, .contact-cta'
+        '.timeline-item, .highlight-card, .skill-category, .cert-card, .education-card, .contact-item, .contact-cta'
     );
 
     fadeElements.forEach(el => el.classList.add('fade-in'));
