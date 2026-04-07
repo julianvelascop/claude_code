@@ -127,8 +127,8 @@ function setTheme(theme) {
 
 document.addEventListener('DOMContentLoaded', () => {
 
-    // --- Initialize theme ---
-    const savedTheme = localStorage.getItem('portfolio-theme') || 'light';
+    // --- Initialize theme (dark is default) ---
+    const savedTheme = localStorage.getItem('portfolio-theme') || 'dark';
     setTheme(savedTheme);
 
     // --- Initialize language ---
